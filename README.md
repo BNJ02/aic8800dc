@@ -1,3 +1,17 @@
+# TP-Link Archer TX1U Nano sur Ubuntu 24.04 (installation rapide)
+
+Prérequis : **Secure Boot désactivé** dans le BIOS, et internet temporaire (partage de connexion USB du téléphone).
+
+```bash
+sudo apt install -y git
+git clone https://github.com/BNJ02/aic8800dc
+sudo aic8800dc/install.sh
+```
+
+Branche la clé : le Wi-Fi apparaît. Le pilote se recompile tout seul à chaque nouveau noyau (DKMS).
+
+---
+
 # aic8800dc
 
 I have updated the code based on the solution given in a tp-link [community post](https://community.tp-link.com/en/home/forum/topic/713458?replyId=1645862).  
