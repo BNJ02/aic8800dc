@@ -1,6 +1,6 @@
 # TP-Link Archer TX1U Nano sur Ubuntu 24.04 (installation rapide)
 
-Prérequis : **Secure Boot désactivé** dans le BIOS, et internet temporaire (partage de connexion USB du téléphone).
+Prérequis : internet temporaire (partage de connexion USB du téléphone).
 
 ```bash
 sudo apt install -y git
@@ -9,6 +9,9 @@ sudo aic8800dc/install.sh
 ```
 
 Branche la clé : le Wi-Fi apparaît. Le pilote se recompile tout seul à chaque nouveau noyau (DKMS).
+
+Si Secure Boot refuse le pilote, le script demande un mot de passe à choisir (une seule fois). Au redémarrage,
+écran bleu : **Enroll MOK → Continue → Yes →** ce mot de passe **→ Reboot**. Ensuite plus rien.
 
 ---
 
