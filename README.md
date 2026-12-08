@@ -8,6 +8,12 @@ git clone https://github.com/BNJ02/aic8800dc
 sudo aic8800dc/install.sh
 ```
 
+Mise à jour (par exemple après une erreur de `sudo apt upgrade` sur un nouveau noyau) :
+
+```bash
+cd ~/aic8800dc && git pull && sudo ./install.sh && sudo apt upgrade
+```
+
 Branche la clé : le Wi-Fi apparaît. Le pilote se recompile tout seul à chaque nouveau noyau (DKMS).
 
 Si Secure Boot refuse le pilote, le script demande un mot de passe à choisir (une seule fois). Au redémarrage,
